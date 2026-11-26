@@ -1,0 +1,46 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}About | Jyoti{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <h1>About Me 👩‍💻</h1>
+    <p>A little about who I am and where I am heading.</p>
+</section>
+
+<section class="section">
+
+    <div class="card about-detail">
+
+        <img src="{% static 'images/jyoti.png' %}" alt="Jyoti" class="profile-img small">
+
+        <div>
+            <h2>Hello, I'm Jyoti 👋</h2>
+            <p>
+                I am a beginner software developer who is learning
+                Python, MySQL, HTML, CSS and Django.
+                I enjoy learning new technologies and building small projects.
+            </p>
+            <p>
+                I am also learning Git and GitHub to manage and share my work.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="card goal-card">
+        <h2>My Goal 🎯</h2>
+        <p>To become a good software developer 🚀</p>
+    </div>
+
+    <div class="btn-row center">
+        <a href="{% url 'education' %}" class="btn btn-primary">My Education 🎓</a>
+        <a href="{% url 'skills' %}" class="btn btn-outline">My Skills 🛠️</a>
+    </div>
+
+</section>
+
+{% endblock %}

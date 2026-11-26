@@ -1,0 +1,90 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Jyoti | Python &amp; Django Learner{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+    <div class="hero-inner">
+
+        <div class="hero-text">
+
+            <span class="hero-badge">👋 Welcome to my portfolio</span>
+
+            <h1>Hi, I'm <span class="highlight">Jyoti</span></h1>
+
+            <p class="tagline">Python &amp; Django Learner | Aspiring Software Developer 💻</p>
+
+            <p class="hero-desc">
+                I am learning Python and Django.
+                I love learning new things and creating small projects.
+            </p>
+
+            <div class="btn-row">
+                <a href="{% url 'projects' %}" class="btn btn-primary">View My Projects 🚀</a>
+                <a href="https://github.com/jyotimehta01" target="_blank" rel="noopener" class="btn btn-outline">Visit My GitHub 💻</a>
+                <a href="{% url 'contact' %}" class="btn btn-pink">Contact Me</a>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="{% static 'images/jyoti.png' %}" alt="Jyoti" class="profile-img">
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SHORT ABOUT -->
+
+<section class="section">
+
+    <h2 class="section-title">About Me 👩‍💻</h2>
+
+    <div class="card about-card">
+        <p>
+            I am a beginner software developer who is learning
+            Python, MySQL, HTML, CSS and Django.
+            I enjoy learning new technologies and building small projects.
+        </p>
+        <a href="{% url 'about' %}" class="btn btn-outline">Know More About Me →</a>
+    </div>
+
+</section>
+
+
+<!-- QUICK LINKS -->
+
+<section class="section section-soft">
+
+    <h2 class="section-title">Explore My Portfolio</h2>
+
+    <div class="grid grid-3">
+
+        <a href="{% url 'education' %}" class="card link-card">
+            <div class="icon">🎓</div>
+            <h3>Education</h3>
+            <p>My school, graduation and JSD course.</p>
+        </a>
+
+        <a href="{% url 'skills' %}" class="card link-card">
+            <div class="icon">🛠️</div>
+            <h3>Skills</h3>
+            <p>Technologies I am learning and using.</p>
+        </a>
+
+        <a href="{% url 'projects' %}" class="card link-card">
+            <div class="icon">💻</div>
+            <h3>Projects</h3>
+            <p>Things I have built while learning.</p>
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock %}
